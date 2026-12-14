@@ -49,10 +49,10 @@ It stops with an error if any `{{...}}` placeholder is left unreplaced.
 4. Green moving words strip (Computers, Buildings, Agriculture…) with a Pause button
 5. `#about` Who we are: independence, and relieving the people who help, next to a framed photo
 6. `#sponsors` Our trusted supporters: Bulawayo Eye Institute, Joshua Nkomo National Foundation, Rubiks Reno & Build, TechTrek Innovation Hub
-7. `#heart` Our heart: the faith section, written to make the meaning plain: Israel was trapped at the Red Sea and God made a way (Exodus 14); people with disabilities often feel trapped and dependent; we want them to feel Jesus has answered their prayers; accessibility is that way through. Photo: church at Driefontein Mission, Zimbabwe
+7. `#heart` Our heart: the faith section, written to make the meaning plain: Israel was trapped at the Red Sea and God made a way (Exodus 14); people with disabilities often feel trapped and dependent; we want them to feel Jesus has answered their prayers; accessibility is that way through. Text only, with no photo, as requested by the owner.
 8. `#work` What we do: Computers, Buildings, Agriculture. Computers and Agriculture use **drawn HTML/CSS mockups** instead of photos: a screen reader speaking the focused button ("SCREEN READER: Save, button…"), and a soil fertility monitoring and control dashboard marked **"Example"** (its values are illustrative, not real data). Each mockup is one `role="img"` with a descriptive `aria-label`; its inner parts are `aria-hidden`. Sizes use `cqw` units on the inner `.sr` / `.soil` wrapper so they scale with the card. Buildings uses a photo.
 9. Belief panel (with photo): "The ability to solve our own problems" (local skills, not waiting for help from outside the country)
-10. `#projects`: **KeysAdapt** and the **Ndebele and Shona screen reader**
+10. `#projects`: **KeysAdapt** (with a real keyboard photograph) and the **Ndebele and Shona screen reader**
 11. `#donate` Donate: ways to give (bank transfer, mobile money, online), all "To be added" for now; buttons go to Contact and Sponsors
 12. `#contact`: Zimbabwe, plus email and phone/WhatsApp (still to be added)
 13. Footer: Donate button and a collapsible **Photo credits** list
