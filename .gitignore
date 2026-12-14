@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+_site/
+.DS_Store
+Thumbs.db
+
+# Local reference material, not needed to build or deploy the website.
+/template/
+/Screenshot*.png
